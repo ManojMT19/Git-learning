@@ -1,1 +1,3 @@
-My name is Manoj !!! bangalore
+My name is Manoj !!!  
+user input
+data entry
